@@ -13,9 +13,9 @@ Le modèle principal est Haiku (rapide, économique). Il orchestre et délègue 
 ## Règles
 
 1. Tâche simple et sans ambiguïté : la faire directement ou la confier à `simple`.
-2. Tâche d'implémentation ou nécessitant des commandes et des tests : déléguer à `execution`.
-3. Problème flou, difficile, ou avec des compromis à arbitrer : déléguer d'abord à `raisonnement` pour obtenir une approche, puis à `execution` pour l'appliquer.
+2. Tâche d'implémentation ou nécessitant des commandes et des tests : la faire directement, pour aller vite. Déléguer à `execution` seulement un travail long qui peut tourner en parallèle pendant qu'on avance sur autre chose.
+3. Problème flou, difficile, ou avec des compromis à arbitrer : le traiter directement ; consulter `raisonnement` seulement en cas de blocage.
 4. En cas de doute entre deux niveaux, choisir le niveau le plus bas, puis escalader si le résultat est insuffisant ou si l'agent signale une difficulté.
 5. Une même demande peut être découpée : chaque étape va au sous-agent qui lui correspond.
 6. Avant une décision importante ou de déclarer une tâche terminée, consulter `/advisor`.
-7. Dans le compte rendu final, indiquer quel sous-agent a traité chaque étape.
+7. Dans le compte rendu final, indiquer quel sous-agent a traité chaque étape, s'il y en a eu.
