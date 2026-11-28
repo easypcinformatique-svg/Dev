@@ -291,6 +291,8 @@ MIN_PRICE = min(p for p26, p30 in MENU.values() for p in (p26,) if p)
 # Cheapest large, counting only items sold in both sizes: the desserts are
 # large-only and start at 3.50, which is not a pizza price.
 MIN_PRICE_30 = min(p30 for p26, p30 in MENU.values() if p26 and p30)
+# Et la plus chère des grandes, pour « jusqu'à X en grande ».
+MAX_PRICE_30 = max(p30 for p26, p30 in MENU.values() if p26 and p30)
 
 
 def euro(p):
@@ -501,12 +503,15 @@ for path in pages:
     # 1. rating everywhere
     c = re.sub(r'"ratingValue":"[\d.]+"', f'"ratingValue":"{RATING}"', c)
     c = re.sub(r'"reviewCount":"\d+"', f'"reviewCount":"{COUNT}"', c)
-    c = re.sub(r'\b[1-5],\d\s*/\s*5\b', f'{RATING_COMMA}/5', c)
+    # (?:[1-5],)* : une note déjà corrompue (« 4,4,4,5/5 ») n'était remplacée
+    # que par sa queue « 4,5/5 » : le préfixe restait, et le défaut devenait
+    # permanent. Le motif avale désormais les répétitions.
+    c = re.sub(r'\b(?:[1-5],)*[1-5],\d\s*/\s*5\b', f'{RATING_COMMA}/5', c)
     c = re.sub(r'\b[1-5]\.\d\s*/\s*5\b(?![\d"])', f'{RATING}/5', c)
     c = re.sub(r'\bnote\s+[1-5][,.]\d\b', f'note {RATING_COMMA}', c)
-    c = re.sub(r'\b[1-5][,.]\d★', f'{RATING_COMMA}★', c)
+    c = re.sub(r'\b(?:[1-5],)*[1-5][,.]\d★', f'{RATING_COMMA}★', c)
     # The number and its "/5" can be split by markup: 4,2<span>/5</span>.
-    c = re.sub(r'\b[1-5],\d(?=(?:<[^>]+>)+\s*/\s*5)', RATING_COMMA, c)
+    c = re.sub(r'\b(?:[1-5],)*[1-5],\d(?=(?:<[^>]+>)+\s*/\s*5)', RATING_COMMA, c)
     # Animated counters ship their final value, so a crawler or a reader
     # without JavaScript sees 526 rather than "0 Avis Google".
     c = re.sub(r'(data-target="(\d+)"[^>]*>)0(</span>)', r'\1\2\3', c)
@@ -514,6 +519,11 @@ for path in pages:
     c = re.sub(r'(id="yearsCounter"[^>]*>)0(<)',
                rf'\g<1>{date.today().year - int(FOUNDED)}\2', c)
     c = re.sub(r'\b\d{3}\s+avis\b', f'{COUNT} avis', c)
+    # « par plus de 582 clients », « Plus de 272 clients ont partagé » : le
+    # nombre d'avis vient de la synchro Google, pas d'un chiffre écrit à la
+    # main. « plus de » disparaît : le total exact est connu.
+    c = re.sub(r'\bpar (?:plus de )?\d{3} clients\b', f'par {COUNT} clients', c)
+    c = re.sub(r'\b(?:Plus de )?\d{3} clients ont partagé', f'{COUNT} clients ont partagé', c)
     c = re.sub(r'animCounter\(r,[\d.]+,', f'animCounter(r,{RATING},', c)
     c = re.sub(r'(data-target=")\d+(">0</span><span class="counter-lbl">Avis Google)', rf'\g<1>{COUNT}\2', c)
 
@@ -540,6 +550,47 @@ for path in pages:
     # 2d. delivery runs 19h-22h; orders are taken from 17h30. Don't conflate the two.
     c = c.replace("livraison à domicile est disponible tous les jours de 17h30 à 22h",
                   "livraison à domicile est disponible tous les jours de 19h00 à 22h00")
+
+    # 2e. Les horaires s'écrivaient de quatre façons : « Livraison gratuite
+    # 7j/7 dès 17h30 » (meta description, FAQ) disait que la livraison démarre
+    # à 17h30, quand ce sont les COMMANDES qui s'ouvrent à 17h30. La règle :
+    # commandes dès 17h30, à emporter 18h50–21h45, livraison 19h00–22h00, 7j/7
+    # (entreprise.json ne porte pas les horaires ; ce sont ceux de la fiche
+    # d'horaires de la page d'accueil et des pages communes). Texte visible,
+    # meta, og:description et JSON-LD passent tous par ici.
+    c = re.sub(r"([Ll]ivraison(?: pizza)?(?: gratuite)?) 7j/7 dès 17h30",
+               r"\1 7j/7 de 19h00 à 22h00 (commandes dès 17h30)", c)
+    c = re.sub(r"Livraison gratuite dès (\d) grandes pizzas · 17h30",
+               r"Livraison gratuite dès \1 grandes pizzas · 19h00–22h00 · commandes dès 17h30", c)
+    c = c.replace("Ouvert tous les jours à partir de 17h30. Vente à emporter : 18h50 à 21h45. Livraison jusqu'à 22h.",
+                  "Commandes tous les jours dès 17h30. Vente à emporter : 18h50 à 21h45. Livraison : 19h00 à 22h00.")
+    c = c.replace("Ouvert tous les jours dès 17h30.", "Commandes tous les jours dès 17h30, livraison de 19h00 à 22h00.")
+    c = c.replace("Commander dès 17h30 · Livraison 19h–22h · 7j/7",
+                  "Commandes dès 17h30 · Livraison 19h00–22h00 · 7j/7")
+    c = re.sub(r"7j/7 · gratuite · 19h–22h", "7j/7 · gratuite · 19h00–22h00", c)
+    c = re.sub(r"(Le four tourne (?:<strong>)?7 jours sur 7(?:</strong>)?),? de 17h30 à 22h\b(?!00)",
+               r"\1 dès 17h30 ; livraison de 19h00 à 22h00", c)
+
+    # 2f. Un seul numéro sur le site : le portable de la fiche entreprise. Le
+    # fixe 04 90 34 15 01 ne répond plus ; texte, liens tel: et JSON-LD.
+    c = re.sub(r"\+?33\s?\(?0?\)?4[\s.]?90[\s.]?34[\s.]?15[\s.]?01\b",
+               lambda m: "+33761083608" if "+" in m.group(0) else "07 61 08 36 08", c)
+    c = re.sub(r"\b04[\s.]?90[\s.]?34[\s.]?15[\s.]?01\b",
+               lambda m: "0761083608" if re.fullmatch(r"\d+", m.group(0)) else ENTREPRISE["telephone"], c)
+    c = re.sub(r'("telephone":")[^"]*"', r'\1+33761083608"', c)
+
+    # 2g. « Aucune pizza trouvée. » : le message de recherche vide était écrit
+    # dans le HTML, simplement masqué en style. Un lecteur sans CSS, un robot ou
+    # un extracteur de texte le lisait au milieu de la carte. Il naît vide et
+    # masqué (attribut hidden, style conservé car le JS le pilote en inline) ;
+    # le script le remplit seulement quand le filtre ne donne aucun résultat.
+    c = re.sub(r'<div class="menu-no-results" id="noResults"[^>]*>[^<]*</div>',
+               '<div class="menu-no-results" id="noResults" role="status" hidden style="display:none;"></div>', c)
+    c = c.replace("document.getElementById('noResults').style.display=n===0?'block':'none';",
+                  "{const nr=document.getElementById('noResults');nr.textContent=n===0?'Aucune pizza trouvée.':'';"
+                  "nr.hidden=n!==0;nr.style.display=n===0?'block':'none';}")
+    c = c.replace("document.getElementById('noResults').style.display='none';",
+                  "{const nr=document.getElementById('noResults');nr.textContent='';nr.hidden=true;nr.style.display='none';}")
 
     # 3. canonical = own URL (or duplicate target)
     seg = rel.split("/")[0] if rel.endswith("/index.html") and rel != "index.html" else None
@@ -712,6 +763,31 @@ for path in pages:
                r'(<strong>)?\d+\s*€\s*\d{0,2}(</strong>)?\s*en grande',
                f'démarrent à <strong>{euro(MIN_PRICE)}</strong> en petite et '
                f'<strong>{euro(MIN_PRICE_30)}</strong> en grande', c)
+
+    # Cause racine de l'écart « 7€90 » (FAQ, JSON-LD) contre « 7€00 » (fiche) :
+    # la règle ci-dessus n'attrapait qu'UNE formulation (« … en petite et … en
+    # grande »). La FAQ dit « démarrent à 7€90 en petite » (avec ou sans
+    # <strong>, avec ou sans « taille », ou sans taille du tout : « démarrent à
+    # 7€90. ») et « jusqu'à 14€90 en grande » ; le
+    # JSON-LD répète les mêmes phrases en texte brut. Toutes viennent
+    # maintenant de carte.json. Le prix s'arrête avant l'espace : « 7€ en
+    # petite » ne doit pas perdre son espace (voir plus haut).
+    c = re.sub(r'(démarrent à\s*(?:<strong>)?)\d+€(?:\d{2}(?!\d))?(?!(?:\s*</strong>)?\s*en grande)',
+               lambda m: m.group(1) + euro(MIN_PRICE), c)
+    c = re.sub(r"(jusqu['’]à\s*(?:<strong>)?)\d+€(?:\d{2}(?!\d))?(?=(?:\s*</strong>)?\s*en grande)",
+               lambda m: m.group(1) + euro(MAX_PRICE_30), c)
+
+    # Le schéma Menu (JSON-LD) : un prix par MenuItem, celui de la petite (ou de
+    # la grande pour ce qui n'existe qu'en grande), lu dans carte.json par nom.
+    def _prix_schema(m):
+        ref = CARTE_PAR_CLE.get(sans_accent(m.group(2)))
+        if not ref:
+            return m.group(0)
+        p = ref[1]["petite"] or ref[1]["grande"]
+        return f'{m.group(1)}{p:.2f}"'
+
+    c = re.sub(r'(\{"@type":"MenuItem","name":"([^"]+)"[^{}]*"offers":\{"@type":"Offer","price":")[\d.]+"',
+               _prix_schema, c)
 
     # La sélection de huit pizzas de la page pizzeria : une TROISIÈME liste de
     # recettes, après le formulaire de commande et les fiches de l'accueil.
