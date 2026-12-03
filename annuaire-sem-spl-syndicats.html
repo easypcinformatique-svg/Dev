@@ -177,7 +177,7 @@ td{padding:11px 13px;vertical-align:top;font-size:13px}
       <div class="stat"><span class="stat-n" id="s-mails">—</span> courriels</div>
       <div class="stat"><span class="stat-n" id="s-tel">—</span> téléphones</div>
       <div class="stat"><span class="stat-n" id="s-shown">—</span> affichées</div>
-      <div class="stat" id="version-stat">v.2026.11.25-17h48</div>
+      <div class="stat" id="version-stat">v.2026.12.03-08h41</div>
     </div>
   </div>
 </header>
@@ -256,7 +256,7 @@ td{padding:11px 13px;vertical-align:top;font-size:13px}
 <footer>
   <div class="footer">
     <span>Sources : annuaire des Epl (export 23/02/2026) &bull; API Annuaire des Entreprises &bull; <span class="footer-warn">Non contractuel</span></span>
-    <span>110 structures &bull; v.2026.11.25-17h48 &bull; &copy; <span id="yr"></span></span>
+    <span>110 structures &bull; v.2026.12.03-08h41 &bull; &copy; <span id="yr"></span></span>
   </div>
 </footer>
 
@@ -292,7 +292,7 @@ let DATA = [
   {nom:"PORTS DE MENTON",sigle:"PORTS DE MENTON",regime:"Spl",secteur:"Tourisme",activite:"Ports de plaisance",adresse:"PORT DE MENTON GARAVAN, TERRE PLEIN DU NOUVEAU PORT",cp:"06500",ville:"Menton",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 92 01 07 30",email:"",web:"www.ports-menton.fr",capital:150000,ca:5679538,effectif:"De 20 à 49 salariés",president:"Littardi",siren:"834873812"},
   {nom:"SEM INTERCOMMUNALE POUR L'AMELIORATION DE LA CIRCULATION ET DU STATIONNEMENT",sigle:"SEMIACS",regime:"Sem",secteur:"Mobilité et stationnement",activite:"Parcs de stationnement de surface, sous sol",adresse:"38 BD RAIMBALDI, BP 1539",cp:"06009",ville:"Nice Cedex 1",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 92 17 52 52",email:"",web:"",capital:2000000,ca:635798,effectif:"De 10 à 19 salariés",president:"",siren:"330712662"},
   {nom:"SEM MERCANTOUR DEVELOPPEMENT",sigle:"MERCANTOUR DEVELOPPEMENT",regime:"Sem",secteur:"Tourisme",activite:"Centrale de réservation",adresse:"PLACE JEAN GAISSA",cp:"06420",ville:"Isola",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 93 23 23 30",email:"",web:"",capital:115000,ca:497835,effectif:"De 1 à 2 salariés",president:"Bihoue",siren:"490146891"},
-  {nom:"SOCIETE ANONYME IMMOBILIERE D'ECONOMIE MIXTE DE SAINT-JEAN CAP FERRAT",sigle:"SAIEM DE SAINT-JEAN-CAP-FERRAT",regime:"Sem",secteur:"Habitat",activite:"Logements locatifs sociaux",adresse:"C/O HÔTEL DE VILLE, 21, AVENUE DENIS SÉMÉRIA",cp:"06230",ville:"St Jean Cap Ferrat",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 94 39 39 60",email:"",web:"",capital:515000,ca:861951,effectif:"De 1 à 2 salariés",president:"",siren:"318188034"},
+  {nom:"SOCIETE ANONYME IMMOBILIERE D'ECONOMIE MIXTE DE SAINT-JEAN CAP FERRAT",sigle:"SAIEM DE SAINT-JEAN-CAP-FERRAT",regime:"Sem",secteur:"Habitat",activite:"Logements locatifs sociaux",adresse:"C/O HÔTEL DE VILLE, 21, AVENUE DENIS SÉMÉRIA",cp:"06230",ville:"St Jean Cap Ferrat",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 94 39 39 60",email:"",web:"",capital:515000,ca:861951,effectif:"De 1 à 2 salariés",president:"Dieterich",siren:"318188034"},
   {nom:"SOCIETE CANNOISE DE CONSTRUCTION ET D'AMENAGEMENT",sigle:"SOCACONAM",regime:"Sem",secteur:"Habitat",activite:"Logements locatifs sociaux",adresse:"VILLA MYOSOTIS, 183 AV MICHEL JOURDAN",cp:"06150",ville:"Cannes",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 93 90 46 50",email:"",web:"www.socaconam.com",capital:228673,ca:2050372,effectif:"De 3 à 5 salariés",president:"Bruneteaux",siren:"695920892"},
   {nom:"SOCIETE D'ECONOMIE MIXTE DE SAINT-ETIENNE-DE-TINEE-AURON",sigle:"SEM CIMES DU MERCANTOUR",regime:"Sem",secteur:"Tourisme",activite:"Remontées mécaniques",adresse:"REMONTEES MECANIQUES, AURON",cp:"06660",ville:"St Etienne De Tinee",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 93 23 00 02",email:"",web:"isola2000.com/annuaire/services/services-utiles/sem-cimes-mercantour-isola-2000",capital:75000,ca:672490,effectif:"De 250 à 499 salariés",president:"Agnelli",siren:"383857299"},
   {nom:"SOCIETE D'ECONOMIE MIXTE DE VENCE",sigle:"SEM DE VENCE",regime:"Sem",secteur:"Mobilité et stationnement",activite:"Parcs de stationnement de surface, sous sol",adresse:"2 RUE LOUIS FUNEL",cp:"06140",ville:"Vence",dept:"Alpes-Maritimes",depcode:"06",region:"Provence-Alpes-Côte d'Azur",tel:"04 93 58 24 44",email:"parking@sem-vence.com",web:"sem-vence.fr",capital:584490,ca:849631,effectif:"De 10 à 19 salariés",president:"",siren:"379376031"},
@@ -624,7 +624,7 @@ function exportSheets(){
       [''],
       ['Source','Annuaire des Epl — export du 23/02/2026'],
       ['Enrichissement','API Annuaire des Entreprises (dirigeants, adresses, contacts)'],
-      ['Version', 'v.2026.11.25-17h48'],
+      ['Version', 'v.2026.12.03-08h41'],
       ['Date export', new Date().toLocaleDateString('fr-FR')],
       ['Structures', rows.length],
       ['Présidents renseignés', rows.filter(d=>d.president).length],
