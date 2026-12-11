@@ -412,8 +412,8 @@ const RANKS=[[0,'Débutant'],[80,'Apprenti'],[250,'Explorateur'],[600,'Expert'],
 const LS='verbes-irreguliers-v1';
 function newPlayer(name,level,seed){const p={name,level,xp:0,streak:0,last:'',verbs:{},sent:{},tests:0,best:{flash:0,chrono:{}},bigScore:0};
   if(seed)WEAK_SEED.forEach(id=>p.verbs[id]={box:0,err:2,seen:1});return p;}
-function fresh(){return{cur:'a',players:{a:newPlayer('Junior','explorer',false),b:newPlayer('Gabriel','expert',true),c:newPlayer('Parents','challenger',false)}};}
-let store=(function(){try{const s=JSON.parse(localStorage.getItem(LS));if(s&&s.players&&s.players.a&&s.players.b){if(!s.players.c)s.players.c=newPlayer('Parents','challenger',false);return s;}}catch(e){}return fresh();})();
+function fresh(){return{cur:'a',players:{a:newPlayer('Thomas','explorer',false),b:newPlayer('Gabrielle','expert',true),c:newPlayer('Julie et Robert','challenger',false)}};}
+let store=(function(){try{const s=JSON.parse(localStorage.getItem(LS));if(s&&s.players&&s.players.a&&s.players.b){if(!s.players.c)s.players.c=newPlayer('Julie et Robert','challenger',false);return s;}}catch(e){}return fresh();})();
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));}catch(e){}}
 const P=()=>store.players[store.cur];
 const LV=()=>LEVELS[P().level];
@@ -543,7 +543,7 @@ function vHome(){
    ['Premier test','Un Flash Test terminé',p.tests>=1],['10 sur 20','Score de 10 ou plus',p.best.flash>=10],['Presque parfait','Score de 16 ou plus',p.best.flash>=16],['20 sur 20','Un Flash Test parfait',p.best.flash>=20],
    ['3 jours de suite','Série de 3 jours',p.streak>=3],['20 verbes solides','20 verbes en boîte 3 ou plus',solid>=20],['Chrono 200','200 points au chrono',Math.max(0,...Object.values(p.best.chrono))>=200]];
   return (store.cur==='c'?parentBoard():'')+`<section class="hero">
-    <span class="tag">${store.cur==='c'?'Session parents : essayez vous-même':'Flash Test à la maison'}</span>
+    <span class="tag">${store.cur==='c'?'Session parents : essayez vous-mêmes':'Flash Test à la maison'}</span>
     <h1>Salut ${esc(p.name)}. <mark>Les verbes irréguliers</mark>, version test de classe.</h1>
     <p>Même tableau que le Flash Test : une case donnée, tu complètes le reste en majuscules, puis 5 phrases à traduire. Tout est corrigé au stylo rouge, et les verbes ratés reviennent plus souvent.</p>
   </section>
