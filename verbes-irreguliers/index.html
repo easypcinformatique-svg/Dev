@@ -453,7 +453,16 @@ const frUnique=v=>frCount[nFr(v.fr[0])]===1;
 const TICK='<svg class="pen" viewBox="0 0 28 24" role="img" aria-label="juste"><path d="M3 14l6 7L25 3"/></svg>';
 const CROSS='<svg class="pen" viewBox="0 0 24 24" role="img" aria-label="faux"><path d="M3 4l18 17M21 3L4 21"/></svg>';
 const SPK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 010 7M19 6a8.5 8.5 0 010 12"/></svg>';
-function speak(t){try{const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.8;speechSynthesis.cancel();speechSynthesis.speak(u);}catch(e){}}
+let TTS=null;
+(async()=>{try{if(window.claude&&window.claude.use)TTS=await window.claude.use('tts');}catch(e){TTS=null;}})();
+function enVoice(){try{const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang));const pref=[/google uk english female/i,/google uk english male/i,/google us english/i,/natural|neural|premium|enhanced/i,/daniel|serena|kate|oliver|samantha|karen|moira/i,/en[-_]GB/i,/en[-_]US/i];for(const r of pref){const v=vs.find(v=>r.test(v.name)||r.test(v.lang));if(v)return v;}return vs[0]||null;}catch(e){return null;}}
+try{speechSynthesis.onvoiceschanged=()=>{};}catch(e){}
+function speak(t){
+  const words=String(t).split(/\s*,\s*/).filter(Boolean);
+  const fallback=()=>{try{speechSynthesis.cancel();const v=enVoice();words.forEach(w=>{const u=new SpeechSynthesisUtterance(w);if(v){u.voice=v;u.lang=v.lang;}else u.lang='en-GB';u.rate=.85;speechSynthesis.speak(u);});}catch(e){}};
+  if(TTS){try{TTS.speak(words.map(w=>({text:w,language:'en',rate:.9}))).catch(fallback);return;}catch(e){}}
+  fallback();
+}
 function dateEN(){const d=new Date(),n=d.getDate();const s=(n%10===1&&n!==11)?'st':(n%10===2&&n!==12)?'nd':(n%10===3&&n!==13)?'rd':'th';return d.toLocaleDateString('en-GB',{weekday:'long'})+', '+n+s+' '+d.toLocaleDateString('en-GB',{month:'long'});}
 const today=()=>new Date().toISOString().slice(0,10);
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),1800);}
