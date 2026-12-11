@@ -413,7 +413,7 @@ const LS='verbes-irreguliers-v1';
 function newPlayer(name,level,seed){const p={name,level,xp:0,streak:0,last:'',verbs:{},sent:{},tests:0,best:{flash:0,chrono:{}},bigScore:0};
   if(seed)WEAK_SEED.forEach(id=>p.verbs[id]={box:0,err:2,seen:1});return p;}
 function fresh(){return{cur:'a',players:{a:newPlayer('Thomas','explorer',false),b:newPlayer('Gabrielle','expert',true),c:newPlayer('Julie et Robert','challenger',false)}};}
-let store=(function(){try{const s=JSON.parse(localStorage.getItem(LS));if(s&&s.players&&s.players.a&&s.players.b){if(!s.players.c)s.players.c=newPlayer('Julie et Robert','challenger',false);return s;}}catch(e){}return fresh();})();
+let store=(function(){try{const s=JSON.parse(localStorage.getItem(LS));if(s&&s.players&&s.players.a&&s.players.b){if(!s.players.c)s.players.c=newPlayer('Julie et Robert','challenger',false);const R={a:['Junior','Thomas'],b:['Gabriel','Gabrielle'],c:['Parents','Julie et Robert']};for(const k in R)if(s.players[k].name===R[k][0])s.players[k].name=R[k][1];return s;}}catch(e){}return fresh();})();
 function save(){try{localStorage.setItem(LS,JSON.stringify(store));}catch(e){}}
 const P=()=>store.players[store.cur];
 const LV=()=>LEVELS[P().level];
