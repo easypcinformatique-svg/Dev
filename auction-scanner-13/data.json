@@ -14,7 +14,7 @@
       "category": "autre",
       "lot_count": null,
       "auction_type": "Adjuge",
-      "scanned_at": "2026-12-16T05:28:06.712742"
+      "scanned_at": "2026-12-16T16:34:37.483927"
     },
     {
       "id": "b6d8051c30eb",
@@ -30,7 +30,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Cession communale via Agorastore - ADJUGE 400 000 EUR",
-      "scanned_at": "2026-12-16T05:28:04.397248"
+      "scanned_at": "2026-12-16T16:34:34.567782"
     },
     {
       "id": "72ac24854c27",
@@ -46,7 +46,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Cession communale via Agorastore - ADJUGE 110 000 EUR",
-      "scanned_at": "2026-12-16T05:28:04.397158"
+      "scanned_at": "2026-12-16T16:34:34.567711"
     },
     {
       "id": "83ac06fe2cd6",
@@ -62,7 +62,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Cession communale via Agorastore - ADJUGE 383 000 EUR",
-      "scanned_at": "2026-12-16T05:28:04.397222"
+      "scanned_at": "2026-12-16T16:34:34.567762"
     },
     {
       "id": "e1a2796b6091",
@@ -78,7 +78,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Cession communale via Agorastore - ADJUGE 595 000 EUR",
-      "scanned_at": "2026-12-16T05:28:04.397196"
+      "scanned_at": "2026-12-16T16:34:34.567742"
     },
     {
       "id": "b90bb49ecca5",
@@ -94,7 +94,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.761967"
+      "scanned_at": "2026-12-16T16:34:23.525193"
     },
     {
       "id": "c6653110be9f",
@@ -110,7 +110,7 @@
       "category": "local",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.761993"
+      "scanned_at": "2026-12-16T16:34:23.525210"
     },
     {
       "id": "04849a0e16ce",
@@ -126,7 +126,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762010"
+      "scanned_at": "2026-12-16T16:34:23.525223"
     },
     {
       "id": "ab57200df463",
@@ -142,7 +142,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762026"
+      "scanned_at": "2026-12-16T16:34:23.525234"
     },
     {
       "id": "3618df92af6b",
@@ -158,7 +158,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762040"
+      "scanned_at": "2026-12-16T16:34:23.525244"
     },
     {
       "id": "995c49fdcb1e",
@@ -174,7 +174,7 @@
       "category": "autre",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762054"
+      "scanned_at": "2026-12-16T16:34:23.525254"
     },
     {
       "id": "13f2f12e3ca8",
@@ -190,7 +190,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762068"
+      "scanned_at": "2026-12-16T16:34:23.525264"
     },
     {
       "id": "45391d80b62e",
@@ -206,7 +206,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762082"
+      "scanned_at": "2026-12-16T16:34:23.525275"
     },
     {
       "id": "e185097db45c",
@@ -222,7 +222,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841699"
+      "scanned_at": "2026-12-16T16:34:35.807564"
     },
     {
       "id": "c0b2ddd0b34e",
@@ -238,7 +238,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841732"
+      "scanned_at": "2026-12-16T16:34:35.807592"
     },
     {
       "id": "fe24eb775e51",
@@ -254,7 +254,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841752"
+      "scanned_at": "2026-12-16T16:34:35.807606"
     },
     {
       "id": "2616c7e2f29e",
@@ -270,7 +270,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente notariale en ligne",
-      "scanned_at": "2026-12-16T05:27:52.762098"
+      "scanned_at": "2026-12-16T16:34:23.525287"
     },
     {
       "id": "b7a78b22ed98",
@@ -286,7 +286,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Saisie - TJ Aix-en-Provence",
-      "scanned_at": "2026-12-16T05:27:52.762112"
+      "scanned_at": "2026-12-16T16:34:23.525298"
     },
     {
       "id": "45371e1d6930",
@@ -302,7 +302,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Saisie - TJ Aix-en-Provence",
-      "scanned_at": "2026-12-16T05:27:52.762125"
+      "scanned_at": "2026-12-16T16:34:23.525307"
     },
     {
       "id": "6ca6c7737182",
@@ -318,7 +318,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques - 2 lots",
-      "scanned_at": "2026-12-16T05:28:04.841773"
+      "scanned_at": "2026-12-16T16:34:35.807622"
     },
     {
       "id": "719aa6c2eaee",
@@ -334,7 +334,7 @@
       "category": "local",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841792"
+      "scanned_at": "2026-12-16T16:34:35.807636"
     },
     {
       "id": "4ff12bc1f6a1",
@@ -350,7 +350,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762138"
+      "scanned_at": "2026-12-16T16:34:23.525317"
     },
     {
       "id": "a3c7dcc9c3af",
@@ -366,7 +366,7 @@
       "category": "local",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762151"
+      "scanned_at": "2026-12-16T16:34:23.525326"
     },
     {
       "id": "7ef538ee6f41",
@@ -382,7 +382,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762171"
+      "scanned_at": "2026-12-16T16:34:23.525342"
     },
     {
       "id": "80a84574a37a",
@@ -398,7 +398,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762184"
+      "scanned_at": "2026-12-16T16:34:23.525351"
     },
     {
       "id": "d3b2ed646a5a",
@@ -414,7 +414,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762198"
+      "scanned_at": "2026-12-16T16:34:23.525362"
     },
     {
       "id": "ea8f464319ce",
@@ -430,7 +430,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762210"
+      "scanned_at": "2026-12-16T16:34:23.525371"
     },
     {
       "id": "4892208b73db",
@@ -446,7 +446,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841812"
+      "scanned_at": "2026-12-16T16:34:35.807651"
     },
     {
       "id": "2e21d24c786c",
@@ -462,7 +462,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841832"
+      "scanned_at": "2026-12-16T16:34:35.807666"
     },
     {
       "id": "1a08634e0526",
@@ -478,7 +478,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841852"
+      "scanned_at": "2026-12-16T16:34:35.807681"
     },
     {
       "id": "885dedf80e23",
@@ -494,7 +494,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841870"
+      "scanned_at": "2026-12-16T16:34:35.807695"
     },
     {
       "id": "4c816fa36669",
@@ -510,7 +510,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762223"
+      "scanned_at": "2026-12-16T16:34:23.525380"
     },
     {
       "id": "e1c8fa296777",
@@ -526,7 +526,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762235"
+      "scanned_at": "2026-12-16T16:34:23.525389"
     },
     {
       "id": "254f81f4d895",
@@ -542,7 +542,7 @@
       "category": "parking",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841891"
+      "scanned_at": "2026-12-16T16:34:35.807709"
     },
     {
       "id": "af5ee2732b1f",
@@ -558,7 +558,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841909"
+      "scanned_at": "2026-12-16T16:34:35.807722"
     },
     {
       "id": "0fe54c299a7a",
@@ -574,7 +574,7 @@
       "category": "autre",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841924"
+      "scanned_at": "2026-12-16T16:34:35.807734"
     },
     {
       "id": "c49fb2cc0d0b",
@@ -590,7 +590,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841946"
+      "scanned_at": "2026-12-16T16:34:35.807750"
     },
     {
       "id": "2c21b7855c81",
@@ -606,7 +606,7 @@
       "category": "autre",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762248"
+      "scanned_at": "2026-12-16T16:34:23.525398"
     },
     {
       "id": "f0b50fac0e66",
@@ -622,7 +622,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Saisie - TJ Marseille",
-      "scanned_at": "2026-12-16T05:27:52.762260"
+      "scanned_at": "2026-12-16T16:34:23.525408"
     },
     {
       "id": "9e2b24666ab9",
@@ -638,7 +638,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841964"
+      "scanned_at": "2026-12-16T16:34:35.807763"
     },
     {
       "id": "a3c701760ea3",
@@ -654,7 +654,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841980"
+      "scanned_at": "2026-12-16T16:34:35.807776"
     },
     {
       "id": "4a23be5e8398",
@@ -670,7 +670,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente aux encheres publiques",
-      "scanned_at": "2026-12-16T05:28:04.841997"
+      "scanned_at": "2026-12-16T16:34:35.807789"
     },
     {
       "id": "028d5f6db5c1",
@@ -686,7 +686,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013820"
+      "scanned_at": "2026-12-16T16:34:33.926697"
     },
     {
       "id": "4bf64f4f4a5b",
@@ -702,7 +702,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013862"
+      "scanned_at": "2026-12-16T16:34:33.926730"
     },
     {
       "id": "67fce2222f5f",
@@ -718,7 +718,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013883"
+      "scanned_at": "2026-12-16T16:34:33.926744"
     },
     {
       "id": "2066a3026e5b",
@@ -734,7 +734,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013900"
+      "scanned_at": "2026-12-16T16:34:33.926757"
     },
     {
       "id": "1cc048675e57",
@@ -750,7 +750,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013919"
+      "scanned_at": "2026-12-16T16:34:33.926770"
     },
     {
       "id": "7509c9ac3392",
@@ -766,7 +766,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013937"
+      "scanned_at": "2026-12-16T16:34:33.926784"
     },
     {
       "id": "878ec7054e89",
@@ -782,7 +782,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013956"
+      "scanned_at": "2026-12-16T16:34:33.926798"
     },
     {
       "id": "583ced8417c2",
@@ -798,7 +798,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Appel a candidature - Limite 29/05/2026",
-      "scanned_at": "2026-12-16T05:28:04.013978"
+      "scanned_at": "2026-12-16T16:34:33.926824"
     },
     {
       "id": "aa1f19d21b97",
@@ -814,7 +814,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Encheres volontaires",
-      "scanned_at": "2026-12-16T05:27:52.682565"
+      "scanned_at": "2026-12-16T16:34:23.418572"
     },
     {
       "id": "5870405d5cc2",
@@ -830,7 +830,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente sur licitation",
-      "scanned_at": "2026-12-16T05:27:52.682503"
+      "scanned_at": "2026-12-16T16:34:23.418528"
     },
     {
       "id": "1ba23bae2830",
@@ -846,7 +846,7 @@
       "category": "local",
       "lot_count": null,
       "auction_type": "Cession bien public",
-      "scanned_at": "2026-12-16T05:27:53.213092"
+      "scanned_at": "2026-12-16T16:34:23.938097"
     },
     {
       "id": "d369cd888064",
@@ -862,7 +862,7 @@
       "category": "local",
       "lot_count": null,
       "auction_type": "Cession bien public",
-      "scanned_at": "2026-12-16T05:27:53.213176"
+      "scanned_at": "2026-12-16T16:34:23.938158"
     },
     {
       "id": "7b5e9c10c0bb",
@@ -878,7 +878,7 @@
       "category": "maison",
       "lot_count": null,
       "auction_type": "Vente judiciaire",
-      "scanned_at": "2026-12-16T05:27:52.682540"
+      "scanned_at": "2026-12-16T16:34:23.418554"
     },
     {
       "id": "858c0df40613",
@@ -894,7 +894,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Cession bien public",
-      "scanned_at": "2026-12-16T05:27:53.213128"
+      "scanned_at": "2026-12-16T16:34:23.938122"
     },
     {
       "id": "4235e2a6c4c7",
@@ -910,7 +910,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Encheres volontaires",
-      "scanned_at": "2026-12-16T05:27:52.682589"
+      "scanned_at": "2026-12-16T16:34:23.418589"
     },
     {
       "id": "e960899ed77f",
@@ -926,7 +926,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente domaniale",
-      "scanned_at": "2026-12-16T05:28:04.663929"
+      "scanned_at": "2026-12-16T16:34:34.814120"
     },
     {
       "id": "88d67ab0330c",
@@ -942,7 +942,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Cession bien public",
-      "scanned_at": "2026-12-16T05:27:53.213153"
+      "scanned_at": "2026-12-16T16:34:23.938140"
     },
     {
       "id": "a6c5f8a91b2a",
@@ -958,7 +958,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente sur licitation",
-      "scanned_at": "2026-12-16T05:27:52.682611"
+      "scanned_at": "2026-12-16T16:34:23.418605"
     },
     {
       "id": "2bee0830056e",
@@ -974,7 +974,7 @@
       "category": "autre",
       "lot_count": null,
       "auction_type": "Vente domaniale",
-      "scanned_at": "2026-12-16T05:28:04.663869"
+      "scanned_at": "2026-12-16T16:34:34.814076"
     },
     {
       "id": "c3bc5dcd2e48",
@@ -990,7 +990,7 @@
       "category": "appartement",
       "lot_count": null,
       "auction_type": "Vente domaniale",
-      "scanned_at": "2026-12-16T05:28:04.663903"
+      "scanned_at": "2026-12-16T16:34:34.814101"
     },
     {
       "id": "5f335e238a2a",
@@ -1006,7 +1006,7 @@
       "category": "terrain",
       "lot_count": null,
       "auction_type": "Vente domaniale",
-      "scanned_at": "2026-12-16T05:28:04.663968"
+      "scanned_at": "2026-12-16T16:34:34.814146"
     }
   ],
   "stats": {
@@ -1049,5 +1049,5 @@
       "France Domaine": 4
     }
   },
-  "generated_at": "2026-12-16T05:28:06.713109"
+  "generated_at": "2026-12-16T16:34:37.484149"
 }
