@@ -1,0 +1,13 @@
+{
+  "nom": "Garage Exemple SARL (fictif)",
+  "forme": "SARL",
+  "activite": "Reparation automobile",
+  "regime_tva": "CA3_TRIMESTRIELLE",
+  "cloture": {"mois": 12, "jour": 31},
+  "convention_collective": "IDCC 1090",
+  "prestataires": {"expert_comptable": "Cabinet comptable", "paie": "Cabinet comptable"},
+  "salaries": [
+    {"ref": "S1", "debut": "2026-12-01", "type_contrat": "CDI", "suivi_renforce": true, "essai_mois": 2},
+    {"ref": "S2", "debut": "2026-12-01", "fin": "2027-02-28", "type_contrat": "CDD", "essai_mois": 1}
+  ]
+}

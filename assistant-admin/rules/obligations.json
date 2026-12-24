@@ -1,0 +1,30 @@
+{
+  "version": "2026-12-24",
+  "avertissement": "Bibliotheque indicative, dates a confirmer avec l'expert-comptable ou l'avocat. Ne constitue pas un conseil juridique, fiscal ou comptable. A revalider chaque annee.",
+  "obligations": [
+    {"libelle": "Declaration de TVA CA3 du trimestre (depot)", "domaine": "TVA", "priorite": 1,
+     "type": "trimestrielle", "jours_apres": 21, "si": ["CA3_TRIMESTRIELLE"], "sauf": ["CESSEE"], "prestataire": "expert_comptable", "a_confirmer": true},
+    {"libelle": "Declaration de TVA CA3 mensuelle (depot)", "domaine": "TVA", "priorite": 1,
+     "type": "mensuelle", "jour": 21, "si": ["CA3_MENSUELLE"], "sauf": ["CESSEE"], "prestataire": "expert_comptable", "a_confirmer": true},
+    {"libelle": "Declaration annuelle de TVA CA12", "domaine": "TVA", "priorite": 2,
+     "type": "apres_cloture", "mois": 3, "jours": 0, "si": ["CA12_ANNUELLE"], "prestataire": "expert_comptable", "a_confirmer": true},
+    {"libelle": "CFE : controle de l'avis et paiement du solde", "domaine": "Fiscal", "priorite": 2,
+     "type": "annuelle", "mois": 12, "jour": 15, "prestataire": "expert_comptable", "a_confirmer": true},
+    {"libelle": "Approbation des comptes (dans les 6 mois apres la cloture)", "domaine": "Juridique", "priorite": 2,
+     "type": "apres_cloture", "mois": 6, "jours": 0, "si": ["SARL", "EURL", "SAS", "SASU"], "prestataire": "expert_comptable", "a_confirmer": true},
+    {"libelle": "DSN mensuelle (declaration sociale nominative)", "domaine": "Social", "priorite": 1,
+     "type": "mensuelle", "jour": 15, "si": ["SALARIES"], "prestataire": "paie", "a_confirmer": true},
+    {"libelle": "Fin de periode d'essai (a verifier dans le contrat)", "domaine": "Social", "priorite": 1,
+     "type": "evenement_salarie", "evenement": "debut", "mois": 0, "mois_depuis_profil": true, "jours": -1, "si": ["SALARIES"], "responsable": "Dirigeant", "a_confirmer": true},
+    {"libelle": "Visite d'information et de prevention (au plus tard 3 mois apres l'embauche)", "domaine": "Social", "priorite": 1,
+     "type": "evenement_salarie", "evenement": "debut", "mois": 3, "jours": 0, "si": ["SALARIES"], "responsable": "Dirigeant", "a_confirmer": true},
+    {"libelle": "Visite medicale a faire AVANT la prise de poste (suivi renforce)", "domaine": "Social", "priorite": 1,
+     "type": "evenement_salarie", "evenement": "debut", "mois": 0, "jours": -7, "si_suivi_renforce": true, "si": ["SALARIES"], "responsable": "Dirigeant", "a_confirmer": true},
+    {"libelle": "Fin de CDD : decider renouvellement, CDI ou fin", "domaine": "Social", "priorite": 2,
+     "type": "evenement_salarie", "evenement": "fin", "mois": -1, "jours": 0, "seulement_cdd": true, "si": ["SALARIES"], "responsable": "Dirigeant", "a_confirmer": true},
+    {"libelle": "Mise a jour annuelle du DUERP", "domaine": "Social", "priorite": 2,
+     "type": "annuelle", "mois": 12, "jour": 31, "si": ["SALARIES"], "responsable": "Dirigeant", "a_confirmer": false},
+    {"libelle": "Revue du calendrier legal et des regles", "domaine": "Pilotage", "priorite": 3,
+     "type": "annuelle", "mois": 1, "jour": 5, "responsable": "Assistant", "a_confirmer": false}
+  ]
+}
